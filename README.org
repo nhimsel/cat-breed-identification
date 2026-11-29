@@ -1,3 +1,22 @@
-warning:
-this branch is old and has architectural issues that have been fixed in the other branches.
-this branch is here for completeness' sake only.
+* ViT
+
+Train a ViT using [[https://github.com/pytorch/pytorch][pytorch]].
+
+** Warning
+
+This branch is old and has architectural issues that have been fixed in the
+other branches.
+
+This branch is here for completeness' sake only.
+
+** Training
+
+The required packages for training can be found in ~requirements.txt~.
+
+Installing in a ~venv~ is recommended.
+
+*** Note
+
+This model performs quite poorly.
+
+It is not recommended to waste CPU cycles training this.
