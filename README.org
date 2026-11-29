@@ -1,0 +1,25 @@
+* cat-breed-idenfitication
+
+This is a collection of neural networks built to identify various breeds of cat.
+
+** Dataset
+
+The dataset used in this project is a combination of:
+- [[https://www.robots.ox.ac.uk/~vgg/data/pets/][oxford-iiit pet]]
+- [[https://www.kaggle.com/datasets/yapwh1208/cats-breed-dataset][yapwh1208/cats-breed-dataset]]
+- [[https://github.com/CatInBeard/cat-breeds-dataset][CatInBeard/cat-breeds-dataset]].
+
+The merged and cleaned version of this dataset is available in [[https://github.com/nhimsel/cat-breed-identification/releases][releases]].
+
+** Models
+
+Each model architecture has been given its own branch.
+These contain the code used to train the model, training logs for the latest
+version, and any other tools built for use with the model.
+
+The branches:
+- [[https://github.com/nhimsel/cat-breed-identification/tree/finetune][finetune]]
+- [[https://github.com/nhimsel/cat-breed-identification/tree/cnn][cnn]]
+- [[https://github.com/nhimsel/cat-breed-identification/tree/vit][vit]]
+
+More information on the contents of each branch can be found in that branch's README.
