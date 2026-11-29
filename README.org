@@ -1,0 +1,33 @@
+* Fine-Tune
+
+Fine-tune a pre-trained model using [[https://github.com/huggingface/pytorch-image-models][timm]] and [[https://github.com/pytorch/pytorch][pytorch]].
+
+** Training
+
+The required packages for training can be found in ~requirements.txt~.
+
+Installing in a ~venv~ is recommended.
+
+Configuration options are found near the top of ~Project.py~, just below
+configuring GPU acceleration.
+
+** Confusion
+
+Makes predictions on an set of images, giving overall accuracy, per-class
+recall, and a list off the most common mistakes.
+
+As with ~Project.py~, configuration for this script is found near the top of
+~confusion.py~, just below configuring GPU acceleration.
+
+** CLI
+
+Uses the model to make a prediction on images passed as args.
+
+Output shows the softmax probability for the top classes.
+
+Usage:
+| Arg          | Description                             |
+|--------------+-----------------------------------------|
+| --checkpoint | path to a checkpoint                    |
+| --model      | specify the model name                  |
+| --topk       | number of softmax probabilities to show |
